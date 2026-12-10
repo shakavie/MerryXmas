@@ -1,9 +1,10 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#155b38">
+<meta name="theme-color" content="#103b2b">
 <title>Merry Christmas, My Love ♡</title>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -12,16 +13,15 @@
 
 <style>
 :root {
-  --red: #b82032;
-  --dark-red: #8f1728;
-  --burgundy: #8f1728;
-  --green: #155b38;
-  --dark-green: #0d4229;
-  --gold: #e5bd55;
-  --cream: #f8f1df;
-  --pink: #f4d5d8;
-  --text: #3e493d;
-  --shadow: 0 15px 45px rgba(21,91,56,.13);
+  --red: #c52238;
+  --dark-red: #82172b;
+  --green: #174b35;
+  --dark-green: #0b3024;
+  --gold: #e8c46c;
+  --ivory: #fff4df;
+  --cream: #f8e8ca;
+  --text: #3b342b;
+  --shadow: 0 18px 45px rgba(0,0,0,.24);
 }
 
 * { box-sizing: border-box; }
@@ -31,22 +31,15 @@ body {
   margin: 0;
   min-height: 100vh;
   font-family: 'Nunito', sans-serif;
-  color: var(--text);
+  color: var(--ivory);
   background:
-    radial-gradient(circle at 10% 10%, #fff 0 2px, transparent 3px),
-    linear-gradient(145deg, #fff7e8 0%, #f8f1df 48%, #e4f1e6 100%);
+    radial-gradient(ellipse at 50% 0%, #245c40 0%, transparent 55%),
+    linear-gradient(145deg, #103b2b, #09291f 75%);
   overflow-x: hidden;
 }
 
-button {
-  font: inherit;
-  -webkit-tap-highlight-color: transparent;
-}
-
-button:focus-visible {
-  outline: 3px solid var(--gold);
-  outline-offset: 4px;
-}
+button { font: inherit; -webkit-tap-highlight-color: transparent; }
+button:focus-visible { outline: 3px solid var(--gold); outline-offset: 4px; }
 
 .ambient {
   position: fixed;
@@ -54,9 +47,8 @@ button:focus-visible {
   pointer-events: none;
   z-index: 0;
   background:
-    radial-gradient(circle at 85% 20%, rgba(255,255,255,.82), transparent 24%),
-    radial-gradient(circle at 15% 80%, rgba(244,213,216,.38), transparent 28%),
-    radial-gradient(circle at 75% 85%, rgba(229,189,85,.14), transparent 24%);
+    radial-gradient(circle at 8% 20%, rgba(232,196,108,.09), transparent 20%),
+    radial-gradient(circle at 90% 75%, rgba(197,34,56,.13), transparent 25%);
 }
 
 #snow {
@@ -71,8 +63,8 @@ button:focus-visible {
   position: absolute;
   top: -20px;
   color: white;
-  opacity: .85;
-  text-shadow: 0 1px 5px rgba(80,80,100,.15);
+  opacity: .8;
+  text-shadow: 0 1px 5px rgba(255,255,255,.3);
   animation: snowfall linear infinite;
 }
 
@@ -90,26 +82,27 @@ button:focus-visible {
   justify-content: space-between;
   align-items: center;
   padding: 14px 6%;
-  background: rgba(248,241,223,.94);
-  backdrop-filter: blur(12px);
-  border-bottom: 1px solid rgba(21,91,56,.16);
+  background: rgba(8,39,29,.94);
+  backdrop-filter: blur(14px);
+  border-bottom: 1px solid rgba(232,196,108,.45);
+  box-shadow: 0 5px 20px rgba(0,0,0,.16);
 }
 
 .brand {
-  color: var(--burgundy);
-  font-family: 'DM Serif Display', serif;
+  color: var(--gold);
+  font-family: 'DM Serif Display',serif;
   font-size: 17px;
-  letter-spacing: .5px;
+  letter-spacing: 1px;
 }
 
 .music-btn {
-  border: 1px solid #dfc28b;
-  background: #fffdf7;
-  color: var(--green);
+  border: 1px solid var(--gold);
+  background: var(--red);
+  color: white;
   border-radius: 30px;
   padding: 9px 15px;
   cursor: pointer;
-  font-weight: 800;
+  font-weight: 900;
   font-size: 12px;
 }
 
@@ -140,7 +133,7 @@ button:focus-visible {
 }
 
 .eyebrow {
-  color: var(--red);
+  color: var(--gold);
   text-transform: uppercase;
   font-weight: 900;
   font-size: 11px;
@@ -155,13 +148,16 @@ h1,h2 {
 h1 {
   font-size: clamp(42px,8vw,76px);
   line-height: 1.05;
-  color: var(--burgundy);
+  color: var(--ivory);
   margin: 15px 0;
+  text-shadow: 0 5px 25px rgba(0,0,0,.25);
 }
+
+h1 i { color: var(--gold); }
 
 h2 {
   font-size: clamp(32px,6vw,49px);
-  color: var(--burgundy);
+  color: var(--ivory);
   margin: 10px 0;
 }
 
@@ -169,34 +165,35 @@ h2 {
   max-width: 480px;
   margin: 12px auto 25px;
   line-height: 1.8;
-  color: #59695a;
+  color: #e4eadf;
   font-size: 15px;
 }
 
 .script {
   font-family: 'Great Vibes',cursive;
-  color: var(--red);
+  color: var(--gold);
   font-size: 38px;
 }
 
 .main-card {
-  background: rgba(255,253,247,.94);
-  border: 1px solid rgba(229,189,85,.58);
+  background: linear-gradient(145deg,#fff5e3,#f0dfc1);
+  color: var(--text);
+  border: 2px solid var(--gold);
   box-shadow: var(--shadow);
-  border-radius: 28px;
+  border-radius: 25px;
   padding: 30px;
 }
 
 .primary-btn {
-  border: none;
-  background: linear-gradient(135deg,#c9273d,#991a2d);
+  border: 2px solid var(--gold);
+  background: linear-gradient(135deg,#d52d43,#97172b);
   color: white;
   border-radius: 40px;
   padding: 14px 26px;
   font-weight: 900;
   letter-spacing: .5px;
   cursor: pointer;
-  box-shadow: 0 8px 20px rgba(184,32,50,.24);
+  box-shadow: 0 8px 20px rgba(0,0,0,.22);
   transition: .25s;
   position: relative;
   z-index: 5;
@@ -204,7 +201,7 @@ h2 {
 
 .primary-btn:hover {
   transform: translateY(-3px);
-  box-shadow: 0 12px 24px rgba(184,32,50,.3);
+  box-shadow: 0 12px 24px rgba(0,0,0,.3);
 }
 
 .primary-btn:disabled {
@@ -214,9 +211,9 @@ h2 {
 }
 
 .secondary-btn {
-  border: 1px solid #dfc28b;
-  background: #fffdf7;
-  color: var(--green);
+  border: 1px solid var(--gold);
+  background: var(--ivory);
+  color: var(--dark-green);
   border-radius: 40px;
   padding: 12px 21px;
   font-weight: 900;
@@ -224,18 +221,14 @@ h2 {
   transition: .2s;
 }
 
-.secondary-btn:hover {
-  background: #f3e5c5;
-  border-color: var(--gold);
-}
-
+.secondary-btn:hover { background: var(--gold); }
 .nav-next { margin-top: 27px; }
 
 .hero-art {
   width: min(280px,75vw);
   margin: 10px auto 15px;
   display: block;
-  filter: drop-shadow(0 14px 12px rgba(80,30,30,.12));
+  filter: drop-shadow(0 14px 12px rgba(0,0,0,.25));
 }
 
 .decoration {
@@ -246,7 +239,7 @@ h2 {
 
 .tiny-note {
   font-size: 12px;
-  color: #718171;
+  color: #e2d6b9;
   margin-top: 18px;
 }
 
@@ -255,18 +248,18 @@ h2 {
 .meter-wrap {
   max-width: 460px;
   margin: 28px auto;
-  background: #e4eee4;
-  border: 5px solid white;
+  background: #e2d6bd;
+  border: 4px solid white;
   border-radius: 40px;
   padding: 7px;
-  box-shadow: inset 0 2px 5px rgba(100,30,40,.08);
+  box-shadow: inset 0 2px 5px rgba(0,0,0,.12);
 }
 
 .meter-fill {
   height: 25px;
   width: 0%;
   border-radius: 30px;
-  background: linear-gradient(90deg,#b82032 0%,#e7a1a5 52%,#e5bd55 100%);
+  background: linear-gradient(90deg,#b51f35,#e6a34d,#e8c46c);
   transition: width .7s cubic-bezier(.2,.8,.2,1);
 }
 
@@ -294,33 +287,33 @@ h2 {
 }
 
 .cookie {
-  border: 2px solid #e6c47f;
-  background: linear-gradient(145deg,#ffe7a6,#edc66b);
+  border: 2px solid var(--gold);
+  background: linear-gradient(145deg,#f7d58c,#dba84f);
   border-radius: 18px;
   min-height: 115px;
   cursor: pointer;
   font-size: 43px;
-  box-shadow: 0 7px 0 #c99c45;
+  box-shadow: 0 7px 0 #95652e;
   transition: .2s;
 }
 
 .cookie:hover { transform: translateY(-5px) rotate(-3deg); }
 
 .cookie.opened {
-  background: #fff8e8;
-  box-shadow: 0 3px 0 #e4c98d;
-  opacity: .7;
+  background: var(--ivory);
+  box-shadow: 0 3px 0 #c9a96c;
+  opacity: .8;
 }
 
 .message-slip {
   display: none;
-  background: #fff8e8;
-  border: 1px dashed #c89d4e;
+  background: var(--ivory);
+  border: 2px dashed #c89d4e;
   padding: 20px;
   border-radius: 13px;
   max-width: 440px;
   margin: 20px auto;
-  color: #596044;
+  color: #55442f;
   line-height: 1.8;
 }
 
@@ -332,13 +325,14 @@ h2 {
 /* CHRISTMAS TREE */
 
 .tree-area {
-  background: linear-gradient(145deg,#e1f0e4 0%,#fff4dc 100%);
-  border: 1px solid #dfc36f;
+  background: linear-gradient(145deg,#174b35,#0b3024);
+  border: 2px solid var(--gold);
   border-radius: 25px;
   max-width: 460px;
   margin: 24px auto;
   padding: 20px;
   position: relative;
+  box-shadow: var(--shadow);
 }
 
 .tree-svg {
@@ -361,12 +355,14 @@ h2 {
 .ornament-btn {
   width: 48px;
   height: 48px;
-  border: 2px solid #dfc36f;
+  border: 2px solid var(--gold);
   border-radius: 50%;
-  background: #fffdf7;
+  background: var(--ivory);
   font-size: 22px;
   cursor: pointer;
 }
+
+#treeMessage { color: var(--gold); }
 
 /* KISS COUNTER */
 
@@ -411,13 +407,13 @@ h2 {
 }
 
 .wish {
-  background: #fffdf7;
-  border: 1px solid #d9e5d8;
+  background: linear-gradient(145deg,#fff5e3,#f0dfc1);
+  border: 1px solid var(--gold);
   border-radius: 17px;
   padding: 18px 13px;
-  color: var(--green);
+  color: var(--dark-green);
   font-weight: 800;
-  box-shadow: 0 5px 15px rgba(50,80,50,.06);
+  box-shadow: 0 5px 15px rgba(0,0,0,.15);
   line-height: 1.6;
 }
 
@@ -432,8 +428,8 @@ h2 {
 .letter-envelope {
   width: min(100%,440px);
   margin: 22px auto 18px;
-  background: #f2dfaa;
-  border: 2px solid var(--gold);
+  background: #9c1e31;
+  border: 3px solid var(--gold);
   border-radius: 12px;
   padding: 12px;
   box-shadow: var(--shadow);
@@ -441,19 +437,20 @@ h2 {
 }
 
 .letter-paper {
-  background: #fffdf6;
+  background: #fff8e9;
   padding: 18px 20px;
   border: 1px solid #e8d9b5;
   border-radius: 7px;
   text-align: left;
   line-height: 1.65;
   font-size: 13.5px;
+  color: #493b30;
 }
 
 .letter-paper h3 {
   font-family: 'DM Serif Display',serif;
   font-size: 26px;
-  color: var(--burgundy);
+  color: var(--dark-red);
   text-align: center;
   font-weight: 400;
   margin: 0 0 14px;
@@ -483,7 +480,7 @@ h2 {
 }
 
 .footer {
-  color: #718171;
+  color: #d8c9a8;
   font-size: 11px;
   margin-top: 30px;
 }
@@ -491,38 +488,18 @@ h2 {
 @media(max-width:520px) {
   .main-card { padding: 22px 16px; }
   .cookie-grid { gap: 9px; }
-
-  .cookie {
-    min-height: 95px;
-    font-size: 36px;
-  }
-
+  .cookie { min-height: 95px; font-size: 36px; }
   .wish-list { grid-template-columns: 1fr; }
   .topbar { padding: 12px 16px; }
-
-  .letter-envelope {
-    padding: 8px;
-    margin: 18px auto 14px;
-  }
-
-  .letter-paper {
-    padding: 15px 14px;
-    font-size: 13px;
-    line-height: 1.6;
-  }
-
-  .letter-paper h3 {
-    font-size: 24px;
-    margin-bottom: 12px;
-  }
-
+  .letter-envelope { padding: 8px; margin: 18px auto 14px; }
+  .letter-paper { padding: 15px 14px; font-size: 13px; line-height: 1.6; }
+  .letter-paper h3 { font-size: 24px; margin-bottom: 12px; }
   .letter-sign { font-size: 29px; }
 }
 </style>
 </head>
 
 <body>
-
 <div class="ambient"></div>
 <div id="snow"></div>
 
@@ -534,12 +511,9 @@ h2 {
 <audio id="music" src="music.m4a" loop preload="auto"></audio>
 
 <!-- SCENE 1: WELCOME -->
-
 <section class="scene active" id="scene1">
   <div class="container">
-
     <div class="eyebrow">✦ December is more magical with you ✦</div>
-
     <h1>Merry Christmas,<br><i>My Love</i></h1>
 
     <p class="subtitle">
@@ -550,20 +524,19 @@ h2 {
     <svg class="hero-art" viewBox="0 0 300 260" xmlns="http://www.w3.org/2000/svg">
       <defs>
         <linearGradient id="giftRed" x1="0" y1="0" x2="1" y2="1">
-          <stop offset="0%" stop-color="#d52c43"/>
-          <stop offset="100%" stop-color="#94172b"/>
+          <stop offset="0%" stop-color="#e83c50"/>
+          <stop offset="100%" stop-color="#82172b"/>
         </linearGradient>
       </defs>
-
-      <ellipse cx="150" cy="231" rx="105" ry="12" fill="#c9b8a2" opacity=".3"/>
+      <ellipse cx="150" cy="231" rx="105" ry="12" fill="#000" opacity=".25"/>
       <path d="M80 103 L220 103 L211 213 L89 213 Z" fill="url(#giftRed)"/>
-      <path d="M65 90 L235 90 L235 116 L65 116 Z" fill="#e5bd55"/>
-      <path d="M142 90 L158 90 L158 213 L142 213 Z" fill="#e9c779"/>
-      <path d="M150 91 C95 20 81 75 150 91 C219 20 230 75 150 91" fill="none" stroke="#e5bd55" stroke-width="11" stroke-linecap="round"/>
-      <circle cx="150" cy="104" r="13" fill="#f8e7b5" stroke="#bd8c38" stroke-width="2"/>
+      <path d="M65 90 L235 90 L235 116 L65 116 Z" fill="#e8c46c"/>
+      <path d="M142 90 L158 90 L158 213 L142 213 Z" fill="#f3d78e"/>
+      <path d="M150 91 C95 20 81 75 150 91 C219 20 230 75 150 91" fill="none" stroke="#e8c46c" stroke-width="11" stroke-linecap="round"/>
+      <circle cx="150" cy="104" r="13" fill="#fff1cc" stroke="#bd8c38" stroke-width="2"/>
       <path d="M144 104 Q150 96 156 104 Q150 113 144 104" fill="#b82032"/>
-      <path d="M48 52 l5 11 11 5 -11 5 -5 11 -5 -11 -11 -5 11 -5z" fill="#e5bd55"/>
-      <path d="M251 143 l4 9 9 4 -9 4 -4 9 -4 -9 -9 -4 9 -4z" fill="#e5bd55"/>
+      <path d="M48 52 l5 11 11 5 -11 5 -5 11 -5 -11 -11 -5 11 -5z" fill="#e8c46c"/>
+      <path d="M251 143 l4 9 9 4 -9 4 -4 9 -4 -9 -9 -4 9 -4z" fill="#e8c46c"/>
       <circle cx="79" cy="169" r="5" fill="#fff"/>
       <circle cx="226" cy="42" r="4" fill="#fff"/>
     </svg>
@@ -574,19 +547,15 @@ h2 {
     <button class="primary-btn" id="startBtn" type="button">
       OPEN YOUR SURPRISE ♡
     </button>
-
     <p class="tiny-note">A Christmas adventure awaits.</p>
   </div>
 </section>
 
 <!-- SCENE 2: LOVE METER -->
-
 <section class="scene" id="scene2">
   <div class="container">
-
     <div class="eyebrow">01 — A very important measurement</div>
     <h2>Measure My Love</h2>
-
     <p class="subtitle">
       I have a question. How much love do you think I have for you?
       Let's find out.
@@ -594,37 +563,21 @@ h2 {
 
     <div class="main-card">
       <div class="meter-number" id="meterNumber">0%</div>
-
-      <div class="meter-wrap">
-        <div class="meter-fill" id="meterFill"></div>
-      </div>
-
-      <p class="meter-message" id="meterMessage">
-        Hmm... let's measure it!
-      </p>
-
-      <button class="primary-btn" id="measureBtn" type="button">
-        MEASURE MY LOVE ♡
-      </button>
+      <div class="meter-wrap"><div class="meter-fill" id="meterFill"></div></div>
+      <p class="meter-message" id="meterMessage">Hmm... let's measure it!</p>
+      <button class="primary-btn" id="measureBtn" type="button">MEASURE MY LOVE ♡</button>
     </div>
 
-    <button class="secondary-btn nav-next" data-go="3" type="button">
-      NEXT SURPRISE →
-    </button>
+    <button class="secondary-btn nav-next" data-go="3" type="button">NEXT SURPRISE →</button>
   </div>
 </section>
 
 <!-- SCENE 3: FORTUNE COOKIES -->
-
 <section class="scene" id="scene3">
   <div class="container">
-
     <div class="eyebrow">02 — A sweet prediction</div>
     <h2>Fortune Cookies</h2>
-
-    <p class="subtitle">
-      Pick a cookie. Maybe it has a message the universe wants you to hear.
-    </p>
+    <p class="subtitle">Pick a cookie. Maybe it has a message the universe wants you to hear.</p>
 
     <div class="cookie-grid">
       <button class="cookie" data-cookie="0" type="button">🥠</button>
@@ -636,43 +589,32 @@ h2 {
     </div>
 
     <div class="message-slip" id="fortuneMessage" aria-live="polite"></div>
-
     <p class="tiny-note">Every cookie holds a different message. ♡</p>
-
-    <button class="secondary-btn nav-next" data-go="4" type="button">
-      NEXT SURPRISE →
-    </button>
+    <button class="secondary-btn nav-next" data-go="4" type="button">NEXT SURPRISE →</button>
   </div>
 </section>
 
 <!-- SCENE 4: CHRISTMAS TREE -->
-
 <section class="scene" id="scene4">
   <div class="container">
-
     <div class="eyebrow">03 — Let's make Christmas prettier</div>
     <h2>Decorate Our Tree</h2>
-
     <p class="subtitle">
       A Christmas tree feels more special with decorations.
       Choose an ornament and tap the tree to place it!
     </p>
 
     <div class="tree-area">
-
       <svg class="tree-svg" viewBox="0 0 280 330" id="treeSvg">
-        <path d="M140 18 L105 83 L123 83 L80 145 L108 145 L57 222 L223 222 L172 145 L200 145 L157 83 L175 83 Z" fill="#155b38" stroke="#0d4229" stroke-width="3"/>
+        <path d="M140 18 L105 83 L123 83 L80 145 L108 145 L57 222 L223 222 L172 145 L200 145 L157 83 L175 83 Z" fill="#155b38" stroke="#e8c46c" stroke-width="2"/>
         <path d="M140 32 L109 84 L124 84 L85 145 L112 145 L65 216 L215 216 L168 145 L195 145 L156 84 L171 84 Z" fill="#247449"/>
         <rect x="121" y="218" width="38" height="48" rx="5" fill="#80502f"/>
-        <path d="M140 4 L145 17 L159 18 L148 27 L152 41 L140 33 L128 41 L132 27 L121 18 L135 17 Z" fill="#e5bd55" stroke="#bd9238" stroke-width="2"/>
-        <path d="M91 104 Q140 140 190 104" fill="none" stroke="#e5bd55" stroke-width="4" stroke-linecap="round"/>
+        <path d="M140 4 L145 17 L159 18 L148 27 L152 41 L140 33 L128 41 L132 27 L121 18 L135 17 Z" fill="#e8c46c" stroke="#bd9238" stroke-width="2"/>
+        <path d="M91 104 Q140 140 190 104" fill="none" stroke="#e8c46c" stroke-width="4" stroke-linecap="round"/>
         <path d="M77 165 Q140 205 203 165" fill="none" stroke="#f0bfc5" stroke-width="4" stroke-linecap="round"/>
         <g id="treeOrnaments"></g>
       </svg>
-
-      <p class="tiny-note">
-        Tap anywhere on the tree to place your chosen decoration.
-      </p>
+      <p class="tiny-note">Tap anywhere on the tree to place your chosen decoration.</p>
     </div>
 
     <div class="tree-options">
@@ -683,63 +625,35 @@ h2 {
       <button class="ornament-btn" data-ornament="✨" type="button">✨</button>
     </div>
 
-    <div id="treeMessage" class="tiny-note" aria-live="polite">
-      Choose your favorite ornament first!
-    </div>
-
-    <button class="secondary-btn nav-next" data-go="5" type="button">
-      NEXT SURPRISE →
-    </button>
+    <div id="treeMessage" class="tiny-note" aria-live="polite">Choose your favorite ornament first!</div>
+    <button class="secondary-btn nav-next" data-go="5" type="button">NEXT SURPRISE →</button>
   </div>
 </section>
 
 <!-- SCENE 5: KISS COUNTER -->
-
 <section class="scene" id="scene5">
   <div class="container">
-
     <div class="eyebrow">04 — A kiss counter</div>
     <h2>Send Me Some Kisses</h2>
-
-    <p class="subtitle">
-      One click equals one virtual kiss.
-      I wonder how many you can collect?
-    </p>
+    <p class="subtitle">One click equals one virtual kiss. I wonder how many you can collect?</p>
 
     <div class="main-card">
       <div class="kiss-count" id="kissCount">0</div>
-
-      <div class="kiss-heart" id="kissHeart" role="button" tabindex="0" aria-label="Send a kiss">
-        💋
-      </div>
-
-      <p class="meter-message" id="kissMessage">
-        Waiting for your kisses...
-      </p>
-
-      <button class="primary-btn" id="kissBtn" type="button">
-        SEND A KISS ♡
-      </button>
+      <div class="kiss-heart" id="kissHeart" role="button" tabindex="0" aria-label="Send a kiss">💋</div>
+      <p class="meter-message" id="kissMessage">Waiting for your kisses...</p>
+      <button class="primary-btn" id="kissBtn" type="button">SEND A KISS ♡</button>
     </div>
 
-    <button class="secondary-btn nav-next" data-go="6" type="button">
-      NEXT SURPRISE →
-    </button>
+    <button class="secondary-btn nav-next" data-go="6" type="button">NEXT SURPRISE →</button>
   </div>
 </section>
 
 <!-- SCENE 6: WISHES -->
-
 <section class="scene" id="scene6">
   <div class="container">
-
     <div class="eyebrow">05 — A few wishes from the heart</div>
     <h2>My Christmas Wishes</h2>
-
-    <p class="subtitle">
-      Christmas is a season of wishes.
-      Here are a few things I hope life gives you.
-    </p>
+    <p class="subtitle">Christmas is a season of wishes. Here are a few things I hope life gives you.</p>
 
     <div class="wish-list">
       <div class="wish"><span>🎄</span>May your days be filled with happiness.</div>
@@ -751,21 +665,15 @@ h2 {
     </div>
 
     <div class="script">You deserve all the good things. ♡</div>
-
-    <button class="primary-btn nav-next" data-go="7" type="button">
-      ONE LAST THING... →
-    </button>
+    <button class="primary-btn nav-next" data-go="7" type="button">ONE LAST THING... →</button>
   </div>
 </section>
 
 <!-- SCENE 7: FINAL LETTER -->
-
 <section class="scene" id="scene7">
   <div class="container">
-
     <div class="eyebrow">06 — Something I've been wanting to say</div>
     <h2>One Last Surprise</h2>
-
     <p class="subtitle">
       You've reached the end of this Christmas adventure.
       But there's something I saved just for you.
@@ -773,21 +681,14 @@ h2 {
 
     <div class="main-card">
       <div style="font-size:65px">💌</div>
-      <div class="script">A letter, from me to you.</div>
-      <p class="subtitle">
-        Take your time. This one means a lot.
-      </p>
-
-      <button class="primary-btn" id="letterBtn" type="button">
-        OPEN MY LETTER ♡
-      </button>
+      <div class="script" style="color:#a51f32">A letter, from me to you.</div>
+      <p class="subtitle" style="color:#665747">Take your time. This one means a lot.</p>
+      <button class="primary-btn" id="letterBtn" type="button">OPEN MY LETTER ♡</button>
     </div>
 
     <div id="letterContent" hidden>
-
       <div class="letter-envelope">
         <div class="letter-paper">
-
           <h3>Merry Christmas, My Love</h3>
 
           <p>Dear <strong>[RECIPIENT'S NAME]</strong>,</p>
@@ -834,9 +735,7 @@ h2 {
           </p>
 
           <p>With all my affection,</p>
-
           <div class="letter-sign">[YOUR NAME] ♡</div>
-
         </div>
       </div>
 
@@ -847,9 +746,9 @@ h2 {
         <svg class="final-tree" viewBox="0 0 150 190">
           <path d="M75 5 L48 52 L58 52 L28 100 L47 100 L14 147 L136 147 L103 100 L122 100 L92 52 L102 52 Z" fill="#155b38"/>
           <rect x="65" y="147" width="20" height="30" fill="#80502f"/>
-          <path d="M75 0 L80 12 L93 12 L83 21 L86 34 L75 26 L64 34 L67 21 L57 12 L70 12 Z" fill="#e5bd55"/>
-          <circle cx="53" cy="80" r="6" fill="#b82032"/>
-          <circle cx="91" cy="103" r="6" fill="#e5bd55"/>
+          <path d="M75 0 L80 12 L93 12 L83 21 L86 34 L75 26 L64 34 L67 21 L57 12 L70 12 Z" fill="#e8c46c"/>
+          <circle cx="53" cy="80" r="6" fill="#c52238"/>
+          <circle cx="91" cy="103" r="6" fill="#e8c46c"/>
           <circle cx="70" cy="130" r="6" fill="#f0bfc5"/>
         </svg>
 
@@ -861,14 +760,13 @@ h2 {
           <path d="M55 55 L75 60 L55 64" fill="#e88d43"/>
           <path d="M47 72 Q55 79 64 72" fill="none" stroke="#b75b64" stroke-width="2"/>
           <path d="M34 29 L76 29 L70 10 L41 10 Z" fill="#b82032"/>
-          <path d="M30 29 L80 29" stroke="#e5bd55" stroke-width="5"/>
+          <path d="M30 29 L80 29" stroke="#e8c46c" stroke-width="5"/>
           <path d="M28 90 Q55 104 83 90" fill="none" stroke="#b82032" stroke-width="8"/>
           <circle cx="55" cy="103" r="3" fill="#49383b"/>
           <circle cx="55" cy="117" r="3" fill="#49383b"/>
           <circle cx="55" cy="131" r="3" fill="#49383b"/>
         </svg>
       </div>
-
     </div>
 
     <div class="footer">Made with love, especially for you. ❄</div>
@@ -895,7 +793,6 @@ function showScene(number) {
 
 const music = document.getElementById('music');
 const musicBtn = document.getElementById('musicBtn');
-
 let musicPlaying = false;
 
 async function playMusic() {
@@ -943,7 +840,6 @@ const snowContainer = document.getElementById('snow');
 
 for (let i = 0; i < 55; i++) {
   const snow = document.createElement('span');
-
   snow.className = 'snowflake';
   snow.textContent = Math.random() > .5 ? '❄' : '•';
   snow.style.left = Math.random() * 100 + '%';
@@ -951,7 +847,6 @@ for (let i = 0; i < 55; i++) {
   snow.style.animationDuration = (Math.random() * 8 + 7) + 's';
   snow.style.animationDelay = (Math.random() * -15) + 's';
   snow.style.opacity = Math.random() * .65 + .25;
-
   snowContainer.appendChild(snow);
 }
 
@@ -974,23 +869,14 @@ document.getElementById('measureBtn').addEventListener('click', function() {
 
   const timer = setInterval(() => {
     value += 2;
-
     if (value > 100) value = 100;
 
     number.textContent = value + '%';
     fill.style.width = value + '%';
 
-    if (value === 30) {
-      message.textContent = 'Aww, that is already a lot!';
-    }
-
-    if (value === 60) {
-      message.textContent = 'Wait... it keeps growing!';
-    }
-
-    if (value === 80) {
-      message.textContent = 'My heart is getting full!';
-    }
+    if (value === 30) message.textContent = 'Aww, that is already a lot!';
+    if (value === 60) message.textContent = 'Wait... it keeps growing!';
+    if (value === 80) message.textContent = 'My heart is getting full!';
 
     if (value === 100) {
       clearInterval(timer);
@@ -1036,7 +922,6 @@ let ornamentCount = 0;
 document.querySelectorAll('[data-ornament]').forEach(button => {
   button.addEventListener('click', () => {
     selectedOrnament = button.dataset.ornament;
-
     document.getElementById('treeMessage').textContent =
       'Selected: ' + selectedOrnament + ' — now tap your tree!';
   });
@@ -1065,9 +950,7 @@ treeSvg.addEventListener('click', function(event) {
     svgPoint.y > 218 ||
     svgPoint.x < 50 ||
     svgPoint.x > 230
-  ) {
-    return;
-  }
+  ) return;
 
   const ornament = document.createElementNS(
     'http://www.w3.org/2000/svg',
@@ -1082,7 +965,6 @@ treeSvg.addEventListener('click', function(event) {
   ornament.textContent = selectedOrnament;
 
   document.getElementById('treeOrnaments').appendChild(ornament);
-
   ornamentCount++;
 
   document.getElementById('treeMessage').textContent =
@@ -1095,7 +977,6 @@ let kisses = 0;
 
 function sendKiss(event) {
   kisses++;
-
   document.getElementById('kissCount').textContent = kisses;
 
   const messages = [
@@ -1110,11 +991,8 @@ function sendKiss(event) {
     messages[Math.min(kisses - 1, messages.length - 1)];
 
   const heart = document.createElement('div');
-
   heart.className = 'floating-heart';
-  heart.textContent = ['❤️','💗','💕','💋'][
-    Math.floor(Math.random() * 4)
-  ];
+  heart.textContent = ['❤️','💗','💕','💋'][Math.floor(Math.random() * 4)];
 
   const x = event.clientX || window.innerWidth / 2;
   const y = event.clientY || window.innerHeight / 2;
@@ -1124,7 +1002,6 @@ function sendKiss(event) {
   heart.style.fontSize = (20 + Math.random() * 20) + 'px';
 
   document.body.appendChild(heart);
-
   setTimeout(() => heart.remove(), 1600);
 }
 
@@ -1147,7 +1024,6 @@ document.getElementById('letterBtn').addEventListener('click', function() {
   const letter = document.getElementById('letterContent');
 
   letter.hidden = false;
-
   this.disabled = true;
   this.textContent = 'LETTER OPENED ♡';
 
@@ -1157,6 +1033,5 @@ document.getElementById('letterBtn').addEventListener('click', function() {
   });
 });
 </script>
-
 </body>
 </html>
